@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the original published article when referencing this research demonstration."
+title: "Explainable fraud detection in smart grids using enhanced deep learning approach"
+authors:
+  - family-names: Younas
+    given-names: Muhammad Zeeshan
+  - family-names: Malik
+    given-names: Muhammad Shahid Iqbal
+preferred-citation:
+  type: article
+  title: "Explainable fraud detection in smart grids using enhanced deep learning approach"
+  authors:
+    - family-names: Younas
+      given-names: Muhammad Zeeshan
+    - family-names: Malik
+      given-names: Muhammad Shahid Iqbal
+  journal: "International Journal of Information Technology"
+  year: 2026
+  doi: 10.1007/s41870-025-03083-x
