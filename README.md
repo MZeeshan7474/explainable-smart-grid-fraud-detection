@@ -17,6 +17,9 @@ An interactive research demonstration accompanying the published study in *Inter
   </a>
 </p>
 
+
+**Offline access:** If GitHub Pages is unavailable, [Download the standalone HTML](https://github.com/MZeeshan7474/explainable-smart-grid-fraud-detection/blob/main/index.html), use the download icon on the file page, and open the saved file in your browser. No installation is required.
+
 ## Interactive simulation
 
 - **Smart grid network:** Explore 24 synthetic consumer accounts across four distribution zones.
