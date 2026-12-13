@@ -88,7 +88,9 @@ Open `index.html` locally or launch the GitHub Pages simulation.
 
 ## Cite this article
 
-Younas, M.Z., Malik, M.S.I. Explainable fraud detection in smart grids using enhanced deep learning approach. *Int. j. inf. tecnol.* (2026). [https://doi.org/10.1007/s41870-025-03083-x](https://doi.org/10.1007/s41870-025-03083-x)
+Younas, M.Z., Malik, M.S.I. Explainable fraud detection in smart grids using enhanced deep learning approach. *Int. j. inf. tecnol.* (2026).
+
+**Paper link (DOI):** [https://doi.org/10.1007/s41870-025-03083-x](https://doi.org/10.1007/s41870-025-03083-x)
 
 Published January 12, 2026.
 
