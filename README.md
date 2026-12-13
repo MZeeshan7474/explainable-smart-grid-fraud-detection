@@ -91,7 +91,3 @@ Open `index.html` locally or launch the GitHub Pages simulation.
 Younas, M.Z., Malik, M.S.I. Explainable fraud detection in smart grids using enhanced deep learning approach. *Int. j. inf. tecnol.* (2026).
 
 **Paper link (DOI):** [https://doi.org/10.1007/s41870-025-03083-x](https://doi.org/10.1007/s41870-025-03083-x)
-
-Published January 12, 2026.
-
-This independent demonstration uses original code, graphics and synthetic data. The publisher's article, figures and underlying consumer records are not redistributed. Article access and reuse are governed by the publisher's terms.
