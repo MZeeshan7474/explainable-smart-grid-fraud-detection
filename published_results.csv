@@ -1,0 +1,21 @@
+experiment,configuration,metric,value,unit,source
+classification,TCN-GCN,Accuracy,95.70,percent,Abstract
+classification,TCN-GCN,F1-score,95.90,percent,Abstract
+classification,TCN-GCN,AUC,98.51,percent,Section 6.3
+dataset,SGCC,Consumer accounts,42372,count,Section 4.1
+dataset,SGCC,Honest accounts,38757,count,Section 4.1
+dataset,SGCC,Fraudulent accounts,3615,count,Section 4.1
+dataset,SGCC,Days,1035,count,Section 4.1
+MARS,GCN,ShineThrough,0.52,ratio,Section 6.4.1
+MARS,LR,ShineThrough,0.01,ratio,Section 6.4.1
+MARS,SVM,ShineThrough,0.00,ratio,Section 6.4.1
+MARS,GCN + GRU,ShineThrough,0.66,ratio,Section 6.4.1
+MARS,GCN + LR,ShineThrough,0.55,ratio,Section 6.4.1
+MARS,GCN + LSTM,ShineThrough,0.52,ratio,Section 6.4.1
+MARS,GCN,Occlusion,0.05,ratio,Section 6.4.2
+MARS,LR,Occlusion,0.68,ratio,Section 6.4.2
+MARS,LSTM,Occlusion,0.89,ratio,Section 6.4.2
+MARS,GCN + LR,Occlusion,0.02,ratio,Section 6.4.2
+MARS,GCN + SVM,Occlusion,0.02,ratio,Section 6.4.2
+MARS,GCN + GRU,Occlusion,0.03,ratio,Section 6.4.2
+MARS,GCN + LSTM,Occlusion,0.05,ratio,Section 6.4.2
